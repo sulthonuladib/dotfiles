@@ -1,10 +1,10 @@
 {
   "bar": {
-    "background": "none",
+    "background": "opaque",
     "layout": {
       "center": [
         {
-          "format": "ddd d MMM h:mm AP",
+          "format": "h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
@@ -26,16 +26,11 @@
                 "@sulthonuladib"
               ],
               "region": "East Java, ID",
-              "unit": "Celcius",
               "zone": "Asia/Jakarta"
             },
             {
               "name": "Jakarta",
               "zone": "Asia/Jakarta"
-            },
-            {
-              "name": "Singapore",
-              "zone": "Asia/Singapore"
             },
             {
               "name": "Dubai",
@@ -46,10 +41,21 @@
               "zone": "Europe/London"
             }
           ],
-          "id": "omarchy.elsewhen"
+          "here": {
+            "lat": -7.11667,
+            "lon": 112.41667,
+            "name": "Lamongan",
+            "region": "East Java, ID",
+            "zone": "Asia/Jakarta"
+          },
+          "id": "omarchy.elsewhen",
+          "units": "C"
         },
         {
           "id": "omarchy.system-update"
+        },
+        {
+          "id": "corico.monitor"
         }
       ],
       "left": [
@@ -64,12 +70,7 @@
         {
           "hidden": [],
           "id": "omarchy.tray",
-          "pinned": [
-            "discord_status_icon_1",
-            "steam",
-            "TelegramDesktop",
-            "mygo-1637-1"
-          ]
+          "pinned": []
         },
         {
           "id": "omarchy.tailscale"
@@ -87,10 +88,8 @@
           "id": "omarchy.audio"
         },
         {
-          "id": "omarchy.monitor"
-        },
-        {
-          "id": "omarchy.power"
+          "id": "omarchy.power",
+          "showPercentage": true
         },
         {
           "iconDown": "↓",
@@ -100,15 +99,14 @@
           "showUnit": true,
           "type": "qml",
           "unit": "MB/s"
+        },
+        {
+          "id": "e7-refresh"
         }
       ],
-      "tray": [
-        {
-          "id": "superwhisper.panel"
-        }
-      ]
+      "tray": []
     },
-    "position": "top"
+    "position": "bottom"
   },
   "dock": {
     "autohide": true,

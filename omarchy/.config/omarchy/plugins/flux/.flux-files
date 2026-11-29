@@ -13,6 +13,7 @@ Flux/components/ChatEntry.qml
 Flux/components/Chip.qml
 Flux/components/CommandList.qml
 Flux/components/Composer.qml
+Flux/components/ConfirmSheet.qml
 Flux/components/DashedRect.qml
 Flux/components/DeviceRow.qml
 Flux/components/Field.qml
