@@ -1,10 +1,7 @@
-# Omarchy environment parity (mirrors /usr/share/omarchy/default/bash/env-bootstrap + envs)
-set -gx OMARCHY_PATH /usr/share/omarchy
 fish_add_path $HOME/.local/bin $HOME/.local/share/mise/shims $HOME/.opencode/bin
 
 set -gx EDITOR "nvim"
 set -gx SUDO_EDITOR $EDITOR
-set -gx BROWSER omarchy-launch-browser
 set -gx BAT_THEME ansi
 set -gx MANROFFOPT "-c"
 set -gx MANPAGER "sh -c 'col -bx | bat -l man -p'"
@@ -13,7 +10,6 @@ set -gx MANPAGER "sh -c 'col -bx | bat -l man -p'"
 # handle the wheel itself (works in tmux), -FX keeps short diffs in scrollback.
 set -gx LESS "-RFX --mouse"
 
-# Tool integrations (mirrors /usr/share/omarchy/default/bash/init)
 if command -q mise
     mise activate fish | source
 end
