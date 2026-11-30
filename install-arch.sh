@@ -1,10 +1,17 @@
 #!/usr/bin/env bash
 
-sudo pacman -Syu --needed --noconfirm stow
-sudo pacman -Syu --needed --noconfirm direnv
-sudo pacman -Syu --needed --noconfirm github-cli
-sudo pacman -Syu --needed --noconfirm discord
-sudo pacman -Syu --needed --noconfirm ansible-core
-sudo pacman -Syu --needed --noconfirm fish
-sudo pacman -Syu --needed --noconfirm tmux neovim fzf fd ripgrep
-# sudo pacman -S --needed --noconfirm 
+#!/usr/bin/env bash
+
+toinstall=(
+    stow
+    direnv
+    fish
+    github-cli ansible-core
+    discord telegram-desktop
+    tmux neovim fzf fd ripgrep
+    obs-studio v4l2loopback-dkms
+    vlc vlc-plugins-all
+    showmethekey
+)
+
+sudo pacman -Syu --needed --noconfirm "${toinstall[@]}"
