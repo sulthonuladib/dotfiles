@@ -12,6 +12,7 @@ toinstall=(
     obs-studio v4l2loopback-dkms
     vlc vlc-plugins-all
     showmethekey
+    docker docker-compose
 )
 
 sudo pacman -Syu --needed --noconfirm "${toinstall[@]}"
