@@ -6,6 +6,7 @@ toinstall=(
     zapfast-bin
     helium-browser-bin
     brave-origin-bin
+    dbx-bin
 )
 
 paru -Syu --needed --noconfirm "${toinstall[@]}"
